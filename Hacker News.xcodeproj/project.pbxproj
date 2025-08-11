@@ -7,18 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AA4A7F362DD481360009C189 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA4A7F352DD481360009C189 /* WebView.swift */; };
 		AAF751592DD4666800985D64 /* Hacker_NewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF751582DD4666800985D64 /* Hacker_NewsApp.swift */; };
-		AAF7515B2DD4666800985D64 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF7515A2DD4666800985D64 /* ContentView.swift */; };
 		AAF7515D2DD4666900985D64 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAF7515C2DD4666900985D64 /* Assets.xcassets */; };
 		AAF751602DD4666900985D64 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAF7515F2DD4666900985D64 /* Preview Assets.xcassets */; };
+		AAF751682DD46C7D00985D64 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF751672DD46C7D00985D64 /* NetworkManager.swift */; };
+		AAF7516A2DD4702B00985D64 /* PostData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF751692DD4702B00985D64 /* PostData.swift */; };
+		AAF7516D2DD47C2500985D64 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF7516C2DD47C2500985D64 /* DetailView.swift */; };
+		AAF7516E2DD47D0F00985D64 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF7515A2DD4666800985D64 /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AA4A7F352DD481360009C189 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
 		AAF751552DD4666800985D64 /* Hacker News.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Hacker News.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AAF751582DD4666800985D64 /* Hacker_NewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hacker_NewsApp.swift; sourceTree = "<group>"; };
 		AAF7515A2DD4666800985D64 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AAF7515C2DD4666900985D64 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AAF7515F2DD4666900985D64 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AAF751672DD46C7D00985D64 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		AAF751692DD4702B00985D64 /* PostData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostData.swift; sourceTree = "<group>"; };
+		AAF7516C2DD47C2500985D64 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +59,9 @@
 		AAF751572DD4666800985D64 /* Hacker News */ = {
 			isa = PBXGroup;
 			children = (
+				AAF7516B2DD47BCB00985D64 /* Views */,
+				AAF751662DD46C6200985D64 /* Models */,
 				AAF751582DD4666800985D64 /* Hacker_NewsApp.swift */,
-				AAF7515A2DD4666800985D64 /* ContentView.swift */,
 				AAF7515C2DD4666900985D64 /* Assets.xcassets */,
 				AAF7515E2DD4666900985D64 /* Preview Content */,
 			);
@@ -65,6 +74,25 @@
 				AAF7515F2DD4666900985D64 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AAF751662DD46C6200985D64 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AAF751672DD46C7D00985D64 /* NetworkManager.swift */,
+				AAF751692DD4702B00985D64 /* PostData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AAF7516B2DD47BCB00985D64 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AAF7515A2DD4666800985D64 /* ContentView.swift */,
+				AAF7516C2DD47C2500985D64 /* DetailView.swift */,
+				AA4A7F352DD481360009C189 /* WebView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -137,7 +165,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AAF7515B2DD4666800985D64 /* ContentView.swift in Sources */,
+				AAF751682DD46C7D00985D64 /* NetworkManager.swift in Sources */,
+				AAF7516E2DD47D0F00985D64 /* ContentView.swift in Sources */,
+				AAF7516A2DD4702B00985D64 /* PostData.swift in Sources */,
+				AA4A7F362DD481360009C189 /* WebView.swift in Sources */,
+				AAF7516D2DD47C2500985D64 /* DetailView.swift in Sources */,
 				AAF751592DD4666800985D64 /* Hacker_NewsApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
